@@ -1,10 +1,11 @@
 def convert(message):
-    message = message.replace(":)", "hi")
-    message = message.replace(":(", "bye")
+    message = message.replace(":)", "🙂").replace(":(", "🙁")
     return message
+
 
 def main():
     message = input("Enter your message : ")
     print(convert(message))
+
 
 main()
