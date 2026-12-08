@@ -1,15 +1,16 @@
-userInput = input("Enter the numbers and the operator : ")
-x, y, z = userInput.split(" ")
-x = int(x)
-z = int(z)
+expression = input("Enter the mathematical expression : ")
+expression = expression.strip()
 
-if y == "+":
-    result = x + z
-elif y == "-":
-    result = x - z
-elif y == "*":
-    result = x * z
-else:
-    result = x / z
+x, y, z = expression.split()
+x = float(x)
+z = float(z)
 
-print(float(result))
+match y:
+    case "+":
+        print(f"{x + z:.1f}")
+    case "-":
+        print(f"{x - z:.1f}")
+    case "*":
+        print(f"{x * z:.1f}")
+    case "/":
+        print(f"{x / z:.1f}")
