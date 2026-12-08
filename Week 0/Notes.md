@@ -24,8 +24,8 @@ name = name.strip().title()
 
 first, last = name.split(" ") - split the string on the basis of a whitespace
 
-if z = 1000, print(f"{z : ,}") - will output 1,000
-if z = 0.666666666, print(f"{z : .2f}") - will output 0.67 - 2 floating point digits
+if z = 1000, print(f"{z :,}") - will output 1,000
+if z = 0.666666666, print(f"{z :.2f}") - will output 0.67 - 2 floating point digits
 
 # Defining Function
 
